@@ -25,6 +25,7 @@ img{max-width:100%;display:block}
 .brand small{display:block;font-family:var(--sans);font-size:10px;letter-spacing:.3em;color:var(--dim);text-transform:uppercase;margin-top:2px}
 .topnav{margin-left:auto;display:flex;align-items:center;gap:20px;flex-wrap:wrap}
 .topnav a{font-size:14px;letter-spacing:.08em;color:var(--dim);text-transform:uppercase}
+.topnav a.btn{color:#1a150c}
 .topnav a:hover{color:var(--cream)}
 .btn{display:inline-block;background:var(--gold);color:#1a150c;font-weight:600;font-size:14px;letter-spacing:.1em;text-transform:uppercase;padding:11px 22px;border-radius:2px}
 .btn:hover{background:#dcb96f;color:#1a150c}
