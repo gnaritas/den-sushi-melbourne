@@ -1,0 +1,82 @@
+{
+ "index_desktop": {
+  "verdict": "CLEAN",
+  "detail": "The layout and visual elements are properly aligned and rendered. There are no signs of overlapping text, broken elements, or image distortion.\n\nVERDICT: CLEAN"
+ },
+ "index_mobile": {
+  "verdict": "CLEAN",
+  "detail": "The website layout is well-organized with consistent typography and clean spacing. There are no misaligned elements, overflowing text, or broken visual components.\n\nVERDICT: CLEAN"
+ },
+ "about_desktop": {
+  "verdict": "CLEAN",
+  "detail": "No visual or layout defects were identified in the provided screenshot.\n\nVERDICT: CLEAN"
+ },
+ "about_mobile": {
+  "verdict": "CLEAN",
+  "detail": "No visual or layout defects were found; the typography, spacing, and image proportions are consistent with the intended upscale design.\n\nVERDICT: CLEAN"
+ },
+ "contact_desktop": {
+  "verdict": "CLEAN",
+  "detail": "No visual or layout defects were identified. The page layout, typography, and interactive elements are consistently rendered and aligned according to the minimalist design aesthetic.\n\nVERDICT: CLEAN"
+ },
+ "contact_mobile": {
+  "verdict": "CLEAN",
+  "detail": "The layout is consistent with a high-end mobile design, showing no misalignments, overflows, or unintentional overlaps. All text and UI elements are correctly rendered and proportional.\n\nVERDICT: CLEAN"
+ },
+ "privacy_desktop": {
+  "verdict": "CLEAN",
+  "detail": "The layout is consistent with an upscale, minimalist aesthetic, featuring clear alignment and no detectable visual or functional errors.\n\nVERDICT: CLEAN"
+ },
+ "privacy_mobile": {
+  "verdict": "CLEAN",
+  "detail": "No visual or layout defects are present; the typography, alignment, and spacing are consistent with a minimalist upscale design.\n\nVERDICT: CLEAN"
+ },
+ "reserve_desktop": {
+  "verdict": "CLEAN",
+  "detail": "No visual or layout defects were found; the grid, typography, and interactive elements are consistent and intentional.\n\nVERDICT: CLEAN"
+ },
+ "reserve_mobile": {
+  "verdict": "CLEAN",
+  "detail": "The layout is consistent, with all text blocks, headings, and buttons correctly aligned and contained within the mobile viewport. There are no signs of overlapping elements, clipping, or broken navigation.\n\nVERDICT: CLEAN"
+ },
+ "sake_desktop": {
+  "verdict": "CLEAN",
+  "detail": "The page layout is clean and consistent with no visible alignment issues, text clipping, or broken elements. All components, including the navigation, image placement, and footer columns, are rendered correctly.\n\nVERDICT: CLEAN"
+ },
+ "sake_mobile": {
+  "verdict": "CLEAN",
+  "detail": "The layout is consistent with a minimal, upscale design. No technical defects, overlapping elements, or broken components are visible in this screenshot.\n\nVERDICT: CLEAN"
+ },
+ "sushi_desktop": {
+  "verdict": "CLEAN",
+  "detail": "There are no visual or layout defects present; the grid alignment, image scaling, and text formatting are consistent with the website's design language.\n\nVERDICT: CLEAN"
+ },
+ "sushi_mobile": {
+  "verdict": "CLEAN",
+  "detail": "The layout is consistent with a high-end minimalist design, featuring well-proportioned imagery, intentional whitespace, and aligned typography. No visual or functional defects are present.\n\nVERDICT: CLEAN"
+ },
+ "visit_desktop": {
+  "verdict": "CLEAN",
+  "detail": "The layout is consistent with a minimalist design, and there are no overlapping elements, text overflows, or broken navigation components.\n\nVERDICT: CLEAN"
+ },
+ "visit_mobile": {
+  "verdict": "MAP-BLANK",
+  "detail": "The layout is clean and responsive, with consistent typography and alignment throughout the mobile view. The map display contains some unrendered tiles which is a typical third-party loading artifact.\n\nVERDICT: MAP-BLANK"
+ },
+ "notfound_desktop": {
+  "verdict": "CLEAN",
+  "detail": "There are no visual or layout defects present; the minimalist design is consistent and elements are properly aligned.\n\nVERDICT: CLEAN"
+ },
+ "notfound_mobile": {
+  "verdict": "DEFECTS",
+  "detail": "The \"DEN HOME\" button is overlapping with the \"RESERVE THROUGH TOCK\" button, obscuring part of its border.\n\nVERDICT: DEFECTS"
+ },
+ "thanks_desktop": {
+  "verdict": "CLEAN",
+  "detail": "No visual or layout defects were found. The site demonstrates consistent grid alignment, clean typography, and intentional use of whitespace.\n\nVERDICT: CLEAN"
+ },
+ "thanks_mobile": {
+  "verdict": "CLEAN",
+  "detail": "This screenshot shows a confirmation page that is visually consistent with the rest of the site and contains no functional layout defects or alignment errors.\n\nVERDICT: CLEAN"
+ }
+}
