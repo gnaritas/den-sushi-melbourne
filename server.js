@@ -71,6 +71,11 @@ const server = http.createServer((req, res) => {
   const url = new URL(req.url, 'http://localhost');
   const params = new URLSearchParams(url.search);
 
+  // ---- health probe ----
+  if (url.pathname === '/healthz') {
+    return send(res, 200, 'text/plain', 'ok', { 'Cache-Control': 'no-store' });
+  }
+
   // ---- funnel pixel: GET /open?t=<token> -> 200 image/gif 43B ----
   if (url.pathname === '/open') {
     console.log('OPEN ' + LABEL + ' ' + JSON.stringify({
